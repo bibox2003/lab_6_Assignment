@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62343897929",
+    "project_id": "notifybridge-lab",
+    "storage_bucket": "notifybridge-lab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62343897929:android:9ccebfc40102728ec27098",
+        "android_client_info": {
+          "package_name": "com.example.notifybridge_lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpv61mAqZKttyZ4MBpPfF-WIpSpNih-3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
